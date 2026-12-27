@@ -5,5 +5,3 @@ Linux (A variant of Unix) is an Open Source computer Operating System which is c
 When you login inside a Linux system, you land on a screen where you can perform required tasks like creating a file, creating a directory, changing current directory etc.
 
 This landing screen gives you a prompt based on your system setting. Most of the time this prompt is a dollar sign $, though you can change it to your favorite symbol. Many linux users call command prompt as dollar prompt.
-
-Following is a screen shot of the Ubuntu Linux after I logged in. Here you can start giving your commands after the dollar sign..
